@@ -97,6 +97,17 @@ Indeks gabungan (skills + MCP + rules + roles): [`../INDEX.md`](../INDEX.md).
 | `rust` | canonical-merge | Rust development environment. Use when the project needs this capability or the user / team manifest asks for it. Use... |
 | `security-awareness` | house | Build role-based learning paths and assess approved, privacy-preserving security awareness and training programs. |
 | `svg-vector-designer` | specialized | Structural SVG creation, vector animation, raster-to-vector conversion, design system icon kits, SVGO-style cleanup, and data visualization diagrams. |
+| `short-drama` | specialized | Master router, workspace initializer, dashboard, and named-document archiver for Short Drama series (YouTube Shorts 9:16 & YouTube Video 16:9). |
+| `short-drama-develop` | specialized | Short drama concept development, series commitments, Series Atlas, and multi-episode batch boundary indexing (on demand). |
+| `short-drama-novel-analyze` | specialized | Long-form novel/story breakdown for short drama adaptation: conflict peaks, compression map, and episode cut-points (on demand). |
+| `short-drama-write` | specialized | Human-grade anti-slop screenplay writing and revision into `script.md` with 0-2.5s hooks and natural spoken subtext. |
+| `short-drama-assets` | specialized | Detachment and continuity locking of characters, shapes, wardrobe states, locations, and props into `Visual settings.md`. |
+| `short-drama-image-prompts` | specialized | Organic, non-plastic reference image prompts for characters, locations, and props into `Image hint.md`. |
+| `short-drama-storyboard` | specialized | Camera lens selection, 9:16/16:9 blocking, non-uniform pacing, and frozen keyframes into `Split-Mirror.md`. |
+| `short-drama-video-prompts` | specialized | Motion prompts, J/L-cut timeline cues, vocal prosody, room-tone foley, and dynamic music direction into `video prompts.md`. |
+| `short-drama-produce` | specialized | Preview-first, confirm-gated generation of actual short drama media (images, multi-voice audio, room tone, video shots). |
+| `short-drama-edit` | specialized | FFmpeg cutting and slicing into `Clip list.md` and `production results/slice/` for YouTube Shorts (9:16) & Video (16:9) plus confirm-gated YouTube upload handoff. |
+| `short-drama-review` | specialized | 5-axis audit of continuity, hook retention, YouTube safe-zones, and Human-Grade Anti-Slop authenticity (`Review-Report.md`). |
 | `youtube-content-specialist` | specialized | YouTube strategy, scriptwriting (hook analysis), thumbnail conception, SEO optimization, metadata, EDL/dead-air detection, chapters, retention analytics, viral analysis, content planning, comment management, and channel audits. |
 | `smart-contract-security` | house | Defensive smart-contract design and review, threat analysis, and authorized test validation. |
 | `sdkman` | canonical-merge | SDKMAN - The Software Development Kit Manager for JVM tools. Use when the project needs this capability or the user /... |
